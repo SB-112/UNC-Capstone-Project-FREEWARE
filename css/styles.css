@@ -61,6 +61,10 @@ body {
   margin-left: 1.4rem;
 }
 
+#nav-bar #search-bar i {
+  color: var(--bg-nav);
+}
+
 #nav-bar #search-bar input {
   width: 90%;
   background-color: var(--search-pill);
