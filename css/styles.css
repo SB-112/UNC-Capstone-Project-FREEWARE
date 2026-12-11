@@ -88,14 +88,13 @@ body {
   align-items: flex-start;
   justify-content: space-around;
   gap: 1.5rem;
-  height: 100vh;
-  margin: 1.5rem;
+  margin: 0 4rem 0;
 }
 .panel {
-  font-family: "Poppins", sans-serif;
+  font-family: "Poppins", "Arial", sans-serif;
   background-color: var(--bg-panel);
   border-radius: 10px;
-  margin-top: 3rem;
+  margin-top: 1.5rem;
 }
 /* Category Panel Section */
 #panel-container #category-panel {
@@ -103,9 +102,9 @@ body {
   max-width: 100%;
 }
 
-#panel-container p:first-child {
+#panel-container #category-panel p:first-child {
   color: var(--text-light);
-  font-size: 1.5rem;
+  font-size: 1rem;
   padding: 1.2rem;
 }
 
@@ -121,47 +120,55 @@ body {
   font-size: 1rem;
   width: 100%;
   text-align: left;
+  transition: all 0.2s ease-out;
 }
 
 #panel-container button:hover {
   background-color: var(--accent);
-  color: var(--text-dark);
+  color: var(--bg-nav);
+  font-size: 1.1rem;
   cursor: pointer;
 }
 
 /* Software Panel Section */
 #panel-container #software-panel {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   justify-content: center;
   width: fit-content;
-  flex: 1 1 28rem;
   min-width: 0;
+  flex: 1 1 28rem;
 }
 #panel-container .card {
   background-color: var(--bg-main);
   border-radius: 10px;
   padding: 10px;
-  margin: 0.8rem;
-  transition: all 0.1s ease-in-out;
+  margin: 0.6rem;
+  transition: all 0.2s ease-out;
   display: flex;
   align-items: center;
   gap: 1rem;
   color: #fff;
+  max-height: 5.75rem;
 }
 
 #panel-container .card:hover {
-  transform: scale(1.1);
-  background-color: var(--accent);
+  transform: scale(1.03);
+  opacity: 85%;
   cursor: pointer;
 }
 #panel-container .card img {
   width: 4.5rem;
   max-width: 7rem;
-  border-radius: 25px;
+  border-radius: 15px;
   flex-shrink: 0;
 }
 
-#panel-container #software-panel .card .text-container {
-  font-size: 0.6rem;
+.card .text-container p:first-child {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.card .text-container p:last-child {
+  font-size: 0.8rem;
 }
