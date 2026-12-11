@@ -1,6 +1,5 @@
 /* Fonts */
 @import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Teko:wght@300..700&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Teko:wght@300..700&display=swap");
 
 * {
   padding: 0;
@@ -36,6 +35,9 @@ body {
   justify-content: space-around;
   align-items: center;
   line-height: 1.5rem;
+  position: sticky;
+  width: 100%;
+  top: 0;
 }
 
 #nav-bar #logo {
@@ -80,4 +82,86 @@ body {
   color: var(--bg-nav);
 }
 
+/* Panels */
+#panel-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-around;
+  gap: 1.5rem;
+  height: 100vh;
+  margin: 1.5rem;
+}
+.panel {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--bg-panel);
+  border-radius: 10px;
+  margin-top: 3rem;
+}
 /* Category Panel Section */
+#panel-container #category-panel {
+  flex-basis: 15rem;
+  max-width: 100%;
+}
+
+#panel-container p:first-child {
+  color: var(--text-light);
+  font-size: 1.5rem;
+  padding: 1.2rem;
+}
+
+#panel-container ul {
+  list-style: none;
+}
+
+#panel-container button {
+  background: none;
+  border: none;
+  color: var(--text-light);
+  padding: 1rem;
+  font-size: 1rem;
+  width: 100%;
+  text-align: left;
+}
+
+#panel-container button:hover {
+  background-color: var(--accent);
+  color: var(--text-dark);
+  cursor: pointer;
+}
+
+/* Software Panel Section */
+#panel-container #software-panel {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  justify-content: center;
+  width: fit-content;
+  flex: 1 1 28rem;
+  min-width: 0;
+}
+#panel-container .card {
+  background-color: var(--bg-main);
+  border-radius: 10px;
+  padding: 10px;
+  margin: 0.8rem;
+  transition: all 0.1s ease-in-out;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: #fff;
+}
+
+#panel-container .card:hover {
+  transform: scale(1.1);
+  background-color: var(--accent);
+  cursor: pointer;
+}
+#panel-container .card img {
+  width: 4.5rem;
+  max-width: 7rem;
+  border-radius: 25px;
+  flex-shrink: 0;
+}
+
+#panel-container #software-panel .card .text-container {
+  font-size: 0.6rem;
+}
