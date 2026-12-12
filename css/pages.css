@@ -12,8 +12,12 @@ body {
   background-color: var(--bg-main);
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 /* Colors */
-:root {
+/* :root {
   --bg-main: #1c2541;
   --bg-nav: #0b132b;
   --bg-panel: #3a506b;
@@ -21,6 +25,15 @@ body {
   --text-light: #caf0f8;
   --text-dark: #03045e;
   --accent: #00b4d8;
+} */
+:root {
+  --bg-main: #1b4332;
+  --bg-nav: #081c15;
+  --bg-panel: #2d6a4f;
+  --search-pill: #b7e4c7;
+  --text-light: #d8f3dc;
+  --text-dark: #1b4332;
+  --accent: #74c69d;
 }
 
 /* Navigation Section */
@@ -35,6 +48,11 @@ body {
   position: sticky;
   width: 100%;
   top: 0;
+  z-index: 100;
+}
+
+#nav-bar .nav-bar-link {
+  text-decoration: none;
 }
 
 #nav-bar #logo {
@@ -82,6 +100,7 @@ body {
   align-items: center;
   justify-content: space-around;
   gap: 2rem;
+  margin: 2rem;
 }
 
 #downloads-section .software-box {
@@ -115,20 +134,108 @@ body {
   border: none;
   color: var(--bg-nav);
   font-size: 1.1rem;
+  transition: all 0.1s ease;
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.5);
+}
+
+#downloads-section .software-details button:hover {
+  opacity: 85%;
+  cursor: pointer;
+  transform: scale(1.1);
 }
 
 #downloads-section .software-sub {
+  font-size: 0.9rem;
   display: flex;
   align-items: center;
   justify-content: center;
+  padding: 2rem;
   gap: 2rem;
 }
 
 #downloads-section .software-sub p {
   background-color: var(--bg-panel);
-  padding: 1.1rem;
+  padding: 1rem;
   color: var(--text-light);
   font-weight: 600;
   border-radius: 20px;
-  margin: 2rem;
+  transition: all 0.1s ease;
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.5);
+}
+
+#downloads-section .software-sub p:hover {
+  opacity: 85%;
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+#software-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--bg-panel);
+  padding: 2rem;
+}
+
+#software-image img {
+  max-width: 720px;
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 10px;
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.5);
+  transition: all 0.1s ease;
+}
+
+#software-image img:hover {
+  transform: translateY(-2px) scale(1.05) rotate(2deg);
+}
+
+#description-section {
+  color: var(--text-light);
+  padding: 6rem;
+  font-size: 1.2rem;
+  font-family: "Arial", sans-serif;
+  line-height: 2rem;
+}
+
+/* Media Queries */
+@media (max-width: 40rem) {
+  .software-details {
+    flex-direction: column;
+    font-size: 0.8rem;
+  }
+
+  .software-details button {
+    width: 90%;
+  }
+
+  .software-details {
+    margin: 1rem;
+  }
+
+  .software-sub {
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 0.2rem;
+    gap: 0.1rem;
+  }
+
+  .software-sub p {
+    align-self: stretch;
+  }
+
+  #nav-bar {
+    text-align: center;
+  }
+  #nav-bar ul {
+    display: none;
+  }
+
+  #description-section {
+    padding: 2rem;
+    font-size: 1rem;
+    line-height: 2rem;
+  }
 }

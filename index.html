@@ -13,10 +13,10 @@
   <body>
     <!-- Logo and Search Bar Section -->
     <nav id="nav-bar">
-      <div>
+      <a href="../index.html" class="nav-bar-link">
         <p id="logo">FREEWARE</p>
         <p>The All-Free App Directory</p>
-      </div>
+      </a>
       <div id="search-bar">
         <i id="search-bar-icon" class="fa-solid fa-magnifying-glass"></i>
         <input type="text" placeholder="Search Software" />
@@ -26,7 +26,8 @@
     <!-- Main Section -->
     <section id="panel-container">
       <aside id="category-panel" class="panel">
-        <p>Categories</p>
+        <input type="checkbox" id="cat-toggle" class="cat-toggle-input" />
+        <label for="cat-toggle" class="cat-toggle-label">Categories</label>
         <ul id="category-buttons">
           <li><button>All</button></li>
           <li><button>Design and Photo</button></li>
@@ -39,80 +40,22 @@
       </aside>
       <main id="software-panel" class="panel">
         <a href="pages/gimp.html" class="card">
-          <img src="images/placeholder-img.png" alt="placeholder image" />
+          <img src="images/icons/gimp-icon.webp" alt="Image of the GIMP icon" />
           <div class="text-container">
-            <p>Placeholder Title</p>
-            <p>Placeholder Text</p>
+            <p>GIMP (GNU Image Manipulation Program)</p>
+            <p>Open-source raster photo editor and image manipulation suite.</p>
           </div>
         </a>
-        <a href="placeholder-app.html" class="card">
-          <img src="images/placeholder-img.png" alt="placeholder image" />
+        <a href="pages/inkscape.html" class="card">
+          <img
+            src="images/icons/inkscape-icon.webp"
+            alt="Image of the Inkscape Icon"
+          />
           <div class="text-container">
-            <p>Placeholder Title</p>
-            <p>Placeholder Text</p>
-          </div>
-        </a>
-        <a href="placeholder-app.html" class="card">
-          <img src="images/placeholder-img.png" alt="placeholder image" />
-          <div class="text-container">
-            <p>Placeholder Title</p>
-            <p>Placeholder Text</p>
-          </div>
-        </a>
-        <a href="placeholder-app.html" class="card">
-          <img src="images/placeholder-img.png" alt="placeholder image" />
-          <div class="text-container">
-            <p>Placeholder Title</p>
-            <p>Placeholder Text</p>
-          </div>
-        </a>
-        <a href="placeholder-app.html" class="card">
-          <img src="images/placeholder-img.png" alt="placeholder image" />
-          <div class="text-container">
-            <p>Placeholder Title</p>
-            <p>Placeholder Text</p>
-          </div>
-        </a>
-        <a href="placeholder-app.html" class="card">
-          <img src="images/placeholder-img.png" alt="placeholder image" />
-          <div class="text-container">
-            <p>Placeholder Title</p>
-            <p>Placeholder Text</p>
-          </div>
-        </a>
-        <a href="placeholder-app.html" class="card">
-          <img src="images/placeholder-img.png" alt="placeholder image" />
-          <div class="text-container">
-            <p>Placeholder Title</p>
-            <p>Placeholder Text</p>
-          </div>
-        </a>
-        <a href="placeholder-app.html" class="card">
-          <img src="images/placeholder-img.png" alt="placeholder image" />
-          <div class="text-container">
-            <p>Placeholder Title</p>
-            <p>Placeholder Text</p>
-          </div>
-        </a>
-        <a href="placeholder-app.html" class="card">
-          <img src="images/placeholder-img.png" alt="placeholder image" />
-          <div class="text-container">
-            <p>Placeholder Title</p>
-            <p>Placeholder Text</p>
-          </div>
-        </a>
-        <a href="placeholder-app.html" class="card">
-          <img src="images/placeholder-img.png" alt="placeholder image" />
-          <div class="text-container">
-            <p>Placeholder Title</p>
-            <p>Placeholder Text</p>
-          </div>
-        </a>
-        <a href="placeholder-app.html" class="card">
-          <img src="images/placeholder-img.png" alt="placeholder image" />
-          <div class="text-container">
-            <p>Placeholder Title</p>
-            <p>Placeholder Text</p>
+            <p>Inkscape</p>
+            <p>
+              Professional vector graphics editor for logos, icons, and SVGs.
+            </p>
           </div>
         </a>
       </main>
