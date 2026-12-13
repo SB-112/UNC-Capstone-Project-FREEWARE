@@ -26,7 +26,7 @@ html {
   --text-dark: #03045e;
   --accent: #00b4d8;
 } */
-:root {
+/* :root {
   --bg-main: #1b4332;
   --bg-nav: #081c15;
   --bg-panel: #2d6a4f;
@@ -34,6 +34,16 @@ html {
   --text-light: #d8f3dc;
   --text-dark: #1b4332;
   --accent: #74c69d;
+} */
+:root {
+  --bg-main: #0f0f0f;
+  --bg-nav: #000;
+  --bg-panel: #232222;
+  --search-pill: #fff;
+  --text-light: #fff;
+  --text-dark: #000;
+  --accent: #fff;
+  --cards: #fff;
 }
 
 /* Navigation Section */
@@ -130,18 +140,22 @@ html {
 #downloads-section .software-details a {
   padding: 1.02rem;
   border-radius: 20px;
-  background-color: var(--search-pill);
-  color: var(--bg-nav);
+  background-color: var(--bg-panel);
+  color: var(--text-light);
   font-size: 1.1rem;
   transition: all 0.1s ease;
   box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.5);
   text-decoration: none;
+  border: 2px solid var(--text-light);
 }
 
 #downloads-section .software-details a:hover {
   background-color: var(--accent);
   cursor: pointer;
   transform: scale(1.1);
+  background-color: var(--cards);
+  color: var(--text-dark);
+  border: 2px solid var(--bg-panel);
 }
 
 #downloads-section .software-sub {
