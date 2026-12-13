@@ -127,19 +127,19 @@ html {
   color: var(--accent);
 }
 
-#downloads-section .software-details button {
+#downloads-section .software-details a {
   padding: 1.02rem;
   border-radius: 20px;
   background-color: var(--search-pill);
-  border: none;
   color: var(--bg-nav);
   font-size: 1.1rem;
   transition: all 0.1s ease;
   box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.5);
+  text-decoration: none;
 }
 
-#downloads-section .software-details button:hover {
-  opacity: 85%;
+#downloads-section .software-details a:hover {
+  background-color: var(--accent);
   cursor: pointer;
   transform: scale(1.1);
 }
