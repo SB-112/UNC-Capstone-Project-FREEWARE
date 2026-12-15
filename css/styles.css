@@ -199,7 +199,7 @@ body {
   color: var(--text-light);
   border: 2px solid var(--border);
   cursor: pointer;
-  box-shadow: 7px 7px 0 var(--bg-card);
+  box-shadow: 7px 7px 0 var(--bg-hover);
 }
 #panel-container .card img {
   width: 4.5rem;
