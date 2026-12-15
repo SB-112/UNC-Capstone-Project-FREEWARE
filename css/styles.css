@@ -71,6 +71,7 @@ body {
 
 #nav-bar #search-bar:hover {
   opacity: 90%;
+  transform: scale(1.05);
 }
 
 #nav-bar #search-bar i {
@@ -100,9 +101,8 @@ body {
   border: 2px solid var(--border);
   border-radius: 30px;
   box-shadow: 3px 3px 0 var(--border);
-  background-image: url("../images/header-bg.jpg");
+  background-image: url("../images/header-bg-2.jpg");
   background-size: cover;
-  background-repeat: no-repeat;
   height: 15rem;
   display: flex;
   justify-content: center;
@@ -114,6 +114,7 @@ body {
 
 #header-intro h1 {
   color: #e1ff00;
+  text-shadow: 3px 3px 10px var(--text-dark);
 }
 /* Panels */
 #panel-container {
