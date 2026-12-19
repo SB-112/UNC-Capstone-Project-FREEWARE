@@ -148,6 +148,7 @@ body {
 }
 
 #panel-container button {
+  background: none;
   border: none;
   color: var(--text-dark);
   padding: 1rem;
