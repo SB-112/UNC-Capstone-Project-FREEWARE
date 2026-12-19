@@ -36,15 +36,15 @@ html {
   --accent: #74c69d;
 } */
 :root {
-  --bg-page: #ffffff;
-  --bg-nav: #6b9fa9;
-  --bg-panel: #e9e9e9;
-  --bg-search: #ffffff;
-  --bg-card: #ffffff;
-  --bg-hover: #111111;
-  --text-light: #ffffff;
-  --text-dark: #111111;
-  --border: #111111;
+  --bg-page: #0f1720;
+  --bg-nav: #1e2a3a;
+  --bg-panel: #1e2a3a;
+  --bg-search: #0f1720;
+  --bg-card: #16202c;
+  --bg-hover: #7a9cc0;
+  --text-light: #e6e7e4;
+  --text-dark: #e6e7e4;
+  --border: #3a5570;
 }
 
 /* Navigation Section */
@@ -143,8 +143,8 @@ html {
 #downloads-section .software-details a {
   padding: 1.02rem;
   border-radius: 20px;
-  background-color: var(--bg-card);
-  color: var(--text-dark);
+  background-color: #7a9cc0;
+  color: #0f1720;
   font-size: 1.1rem;
   transition: all 0.1s ease;
   box-shadow: 4px 4px 0 var(--border);
@@ -154,11 +154,11 @@ html {
 
 #downloads-section .software-details a:hover {
   cursor: pointer;
-  transform: scale(1.1);
-  background-color: var(--bg-hover);
-  color: var(--text-light);
+  transform: translateY(5px) translateX(5px);
+  background-color: #e6e7e4;
+  color: #0f1720;
   border: 2px solid var(--border);
-  box-shadow: 7px 7px 0 var(--bg-card);
+  box-shadow: 0px 0px 0 var(--bg-card);
 }
 
 #downloads-section .software-sub {
@@ -171,7 +171,7 @@ html {
 }
 
 #downloads-section .software-sub p {
-  background-color: #d8cccc;
+  background-color: #16202c;
   padding: 1rem;
   color: var(--text-dark);
   font-weight: 600;
@@ -183,8 +183,10 @@ html {
 
 #downloads-section .software-sub p:hover {
   opacity: 85%;
-  transform: scale(1.05);
+  /* transform: scale(1.05); */
+  transform: translateY(5px) translateX(5px);
   cursor: pointer;
+  box-shadow: 0px 0px 0 var(--border);
 }
 
 #software-image {
